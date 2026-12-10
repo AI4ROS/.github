@@ -15,40 +15,9 @@
 
 AI4ROS (**AI for ROS**) builds open-source ROS 2 packages that put state-of-the-art artificial intelligence on real robots. We wrap leading open models — Ultralytics YOLO, llama.cpp, whisper.cpp, Silero VAD and Piper — in native C++ ROS 2 nodes with standard topics, actions, services and parameters.
 
-The result is a practical AI stack for robotics: a robot can **see**, **hear**, **understand**, **reason** and **talk**, with no cloud dependency at runtime and a native C++ core.
+The result is a practical AI toolkit for robotics: a robot can **see**, **hear**, **understand**, **reason** and **talk**, with no cloud dependency at runtime and a native C++ core.
 
 ---
-
-## The stack
-
-The projects are independent building blocks that compose over standard ROS 2 interfaces. The voice assistant is self-contained; vision plugs into your robot application through regular topics.
-
-```mermaid
-flowchart LR
-    subgraph Vision["Vision"]
-        CAM([Camera]) -->|frames| YOLO["yolo_ros<br/>detection · segmentation<br/>pose · tracking · 3D"]
-        YOLO -->|detections · tracks · 3D| TOPICS([ROS 2 topics])
-    end
-
-    subgraph Voice["Voice assistant"]
-        MIC([Microphone]) -->|audio| AUDIO["audio_common<br/>capture · playback · AEC"]
-        AUDIO -->|audio| WHISPER["whisper_ros<br/>VAD + speech-to-text"]
-        WHISPER -->|transcript| CHAT["chatbot_ros<br/>dialogue + memory"]
-        CHAT -->|prompt| LLAMA["llama_ros<br/>LLM / VLM"]
-        LLAMA -->|response| CHAT
-        CHAT -->|text| PIPER["piper_ros<br/>text-to-speech"]
-        PIPER -->|audio| AUDIO
-        AUDIO -->|audio| SPK([Speaker])
-    end
-```
-
-`yolo_ros` is **not** a dependency of `chatbot_ros` or `llama_ros`: it publishes detections, tracks and 3D objects on standard topics for your application to consume. `llama_ros` can also receive images directly for VLM prompts, without going through YOLO.
-
-- **See** with [`yolo_ros`](https://github.com/AI4ROS/yolo_ros): detection, segmentation, pose, oriented boxes, classification, tracking and 3D lifting.
-- **Hear** with [`audio_common`](https://github.com/AI4ROS/audio_common) and [`whisper_ros`](https://github.com/AI4ROS/whisper_ros): PortAudio capture, echo cancellation, VAD and speech-to-text.
-- **Think** with [`llama_ros`](https://github.com/AI4ROS/llama_ros): local LLMs and VLMs, tool calling, reasoning, embeddings and reranking.
-- **Speak** with [`piper_ros`](https://github.com/AI4ROS/piper_ros): neural text-to-speech with downloadable voices.
-- **Converse** with [`chatbot_ros`](https://github.com/AI4ROS/chatbot_ros): a complete voice assistant with barge-in and memory.
 
 ## Projects
 
