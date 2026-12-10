@@ -6,13 +6,13 @@ A repository may publish its own `SUPPORT.md`; when it does, that file takes pre
 
 ## Where to ask
 
-| I need... | Where to go |
-| :--- | :--- |
-| To report a bug | Open an issue in the affected repository with the **Bug report** form. |
-| To request a feature | Open an issue in the affected repository with the **Feature request** form. |
-| Help using a package | Read the repository `README.md` and `docs/` first. If that does not help, open a question issue, or use GitHub Discussions if the repository has them enabled. |
-| To report a security vulnerability | Follow [SECURITY.md](SECURITY.md). Never open a public issue for a vulnerability. |
-| To discuss collaboration or commercial support | Email **mgons@unileon.es**. |
+| I need...                                      | Where to go                                                                                                                                                    |
+| :--------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| To report a bug                                | Open an issue in the affected repository with the **Bug report** form.                                                                                         |
+| To request a feature                           | Open an issue in the affected repository with the **Feature request** form.                                                                                    |
+| Help using a package                           | Read the repository `README.md` and `docs/` first. If that does not help, open a question issue, or use GitHub Discussions if the repository has them enabled. |
+| To report a security vulnerability             | Follow [SECURITY.md](SECURITY.md). Never open a public issue for a vulnerability.                                                                              |
+| To discuss collaboration or commercial support | Email **mgons@unileon.es**.                                                                                                                                    |
 
 ## Before you ask
 
@@ -27,14 +27,14 @@ Help us help you:
 
 ## Project documentation
 
-| Project | Documentation |
-| :--- | :--- |
-| [yolo_ros](https://github.com/AI4ROS/yolo_ros) | [README](https://github.com/AI4ROS/yolo_ros#readme) · [`docs/`](https://github.com/AI4ROS/yolo_ros/tree/main/docs) |
-| [llama_ros](https://github.com/AI4ROS/llama_ros) | [README](https://github.com/AI4ROS/llama_ros#readme) · [`docs/`](https://github.com/AI4ROS/llama_ros/tree/main/docs) |
-| [whisper_ros](https://github.com/AI4ROS/whisper_ros) | [README](https://github.com/AI4ROS/whisper_ros#readme) |
-| [audio_common](https://github.com/AI4ROS/audio_common) | [README](https://github.com/AI4ROS/audio_common#readme) |
-| [piper_ros](https://github.com/AI4ROS/piper_ros) | [README](https://github.com/AI4ROS/piper_ros#readme) |
-| [chatbot_ros](https://github.com/AI4ROS/chatbot_ros) | [README](https://github.com/AI4ROS/chatbot_ros#readme) |
+| Project                                                | Documentation                                                                                                        |
+| :----------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------- |
+| [yolo_ros](https://github.com/AI4ROS/yolo_ros)         | [README](https://github.com/AI4ROS/yolo_ros#readme) · [`docs/`](https://github.com/AI4ROS/yolo_ros/tree/main/docs)   |
+| [llama_ros](https://github.com/AI4ROS/llama_ros)       | [README](https://github.com/AI4ROS/llama_ros#readme) · [`docs/`](https://github.com/AI4ROS/llama_ros/tree/main/docs) |
+| [whisper_ros](https://github.com/AI4ROS/whisper_ros)   | [README](https://github.com/AI4ROS/whisper_ros#readme)                                                               |
+| [audio_common](https://github.com/AI4ROS/audio_common) | [README](https://github.com/AI4ROS/audio_common#readme)                                                              |
+| [piper_ros](https://github.com/AI4ROS/piper_ros)       | [README](https://github.com/AI4ROS/piper_ros#readme)                                                                 |
+| [chatbot_ros](https://github.com/AI4ROS/chatbot_ros)   | [README](https://github.com/AI4ROS/chatbot_ros#readme)                                                               |
 
 ## Contributing
 

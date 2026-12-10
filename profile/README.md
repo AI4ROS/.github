@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://avatars.githubusercontent.com/u/362136298?s=200&v=4" width="112" alt="AI4ROS logo"/>
+<img src="../images/AI4ROS_Robotics_Logo.png" alt="AI4ROS logo"/>
 
 # AI4ROS
 
@@ -42,14 +42,14 @@ flowchart LR
 
 ## Projects
 
-| Project | What it does | Docs | License |
-| :--- | :--- | :---: | :---: |
-| [**yolo_ros**](https://github.com/AI4ROS/yolo_ros) | Ultralytics YOLO for ROS 2: object detection, instance segmentation, human pose, OBB, classification, ByteTrack/BoT-SORT tracking and 3D detection from depth. Pure C++/ONNX Runtime with CUDA, TensorRT, QNN and CPU execution providers. | [README](https://github.com/AI4ROS/yolo_ros#readme) · [docs](https://github.com/AI4ROS/yolo_ros/tree/main/docs) | MIT |
-| [**llama_ros**](https://github.com/AI4ROS/llama_ros) | llama.cpp for ROS 2: GGUF LLMs and VLMs, OpenAI-compatible chat completions, tool calling, reasoning, streaming, embeddings, reranking, speculative decoding, GBNF grammars and LoRA. | [README](https://github.com/AI4ROS/llama_ros#readme) · [docs](https://github.com/AI4ROS/llama_ros/tree/main/docs) | MIT |
-| [**whisper_ros**](https://github.com/AI4ROS/whisper_ros) | Silero VAD + whisper.cpp speech-to-text for ROS 2, with streaming transcription, language detection and translation, token timestamps and speaker turns. | [README](https://github.com/AI4ROS/whisper_ros#readme) | MIT |
-| [**audio_common**](https://github.com/AI4ROS/audio_common) | PortAudio-based audio capture and playback for ROS 2, with espeak TTS, a WAV music player and WebRTC acoustic echo cancellation so a robot can keep listening while it speaks. | [README](https://github.com/AI4ROS/audio_common#readme) | MIT |
-| [**piper_ros**](https://github.com/AI4ROS/piper_ros) | Piper neural text-to-speech for ROS 2, with Hugging Face voice downloads, multi-speaker voices and English/Spanish launch examples. | [README](https://github.com/AI4ROS/piper_ros#readme) | MIT |
-| [**chatbot_ros**](https://github.com/AI4ROS/chatbot_ros) | A complete voice assistant for ROS 2, orchestrating Whisper, llama_ros, Piper and AEC with a YASMIN state machine. Barge-in, short- and long-term memory, voice-friendly answers. | [README](https://github.com/AI4ROS/chatbot_ros#readme) | Apache-2.0 |
+| Project                                                    | What it does                                                                                                                                                                                                                               |                                                       Docs                                                        |  License   |
+| :--------------------------------------------------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------------------------: | :--------: |
+| [**yolo_ros**](https://github.com/AI4ROS/yolo_ros)         | Ultralytics YOLO for ROS 2: object detection, instance segmentation, human pose, OBB, classification, ByteTrack/BoT-SORT tracking and 3D detection from depth. Pure C++/ONNX Runtime with CUDA, TensorRT, QNN and CPU execution providers. |  [README](https://github.com/AI4ROS/yolo_ros#readme) · [docs](https://github.com/AI4ROS/yolo_ros/tree/main/docs)  |    MIT     |
+| [**llama_ros**](https://github.com/AI4ROS/llama_ros)       | llama.cpp for ROS 2: GGUF LLMs and VLMs, OpenAI-compatible chat completions, tool calling, reasoning, streaming, embeddings, reranking, speculative decoding, GBNF grammars and LoRA.                                                      | [README](https://github.com/AI4ROS/llama_ros#readme) · [docs](https://github.com/AI4ROS/llama_ros/tree/main/docs) |    MIT     |
+| [**whisper_ros**](https://github.com/AI4ROS/whisper_ros)   | Silero VAD + whisper.cpp speech-to-text for ROS 2, with streaming transcription, language detection and translation, token timestamps and speaker turns.                                                                                   |                              [README](https://github.com/AI4ROS/whisper_ros#readme)                               |    MIT     |
+| [**audio_common**](https://github.com/AI4ROS/audio_common) | PortAudio-based audio capture and playback for ROS 2, with espeak TTS, a WAV music player and WebRTC acoustic echo cancellation so a robot can keep listening while it speaks.                                                             |                              [README](https://github.com/AI4ROS/audio_common#readme)                              |    MIT     |
+| [**piper_ros**](https://github.com/AI4ROS/piper_ros)       | Piper neural text-to-speech for ROS 2, with Hugging Face voice downloads, multi-speaker voices and English/Spanish launch examples.                                                                                                        |                               [README](https://github.com/AI4ROS/piper_ros#readme)                                |    MIT     |
+| [**chatbot_ros**](https://github.com/AI4ROS/chatbot_ros)   | A complete voice assistant for ROS 2, orchestrating Whisper, llama_ros, Piper and AEC with a YASMIN state machine. Barge-in, short- and long-term memory, voice-friendly answers.                                                          |                              [README](https://github.com/AI4ROS/chatbot_ros#readme)                               | Apache-2.0 |
 
 > **Model licenses are separate.** The repositories are open source, but model weights keep their upstream licenses. For example, Ultralytics YOLO weights are AGPL-3.0 unless you have a commercial license from Ultralytics. Always check the license of the model you deploy.
 

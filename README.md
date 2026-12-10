@@ -4,15 +4,15 @@ This is the [AI4ROS](https://github.com/AI4ROS) organization's `.github` reposit
 
 ## Contents
 
-| File | Purpose |
-| :--- | :--- |
-| [`profile/README.md`](profile/README.md) | The organization profile rendered at [github.com/AI4ROS](https://github.com/AI4ROS) |
-| [`CONTRIBUTING.md`](CONTRIBUTING.md) | How to report bugs, request features and contribute code |
-| [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md) | Community standards and enforcement guidelines |
-| [`SECURITY.md`](SECURITY.md) | How to report vulnerabilities privately |
-| [`SUPPORT.md`](SUPPORT.md) | Where to get help with an AI4ROS project |
-| [`.github/ISSUE_TEMPLATE/`](.github/ISSUE_TEMPLATE) | Default bug, feature request and question forms |
-| [`.github/PULL_REQUEST_TEMPLATE.md`](.github/PULL_REQUEST_TEMPLATE.md) | Default pull request checklist |
+| File                                                                   | Purpose                                                                             |
+| :--------------------------------------------------------------------- | :---------------------------------------------------------------------------------- |
+| [`profile/README.md`](profile/README.md)                               | The organization profile rendered at [github.com/AI4ROS](https://github.com/AI4ROS) |
+| [`CONTRIBUTING.md`](CONTRIBUTING.md)                                   | How to report bugs, request features and contribute code                            |
+| [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md)                             | Community standards and enforcement guidelines                                      |
+| [`SECURITY.md`](SECURITY.md)                                           | How to report vulnerabilities privately                                             |
+| [`SUPPORT.md`](SUPPORT.md)                                             | Where to get help with an AI4ROS project                                            |
+| [`.github/ISSUE_TEMPLATE/`](.github/ISSUE_TEMPLATE)                    | Default bug, feature request and question forms                                     |
+| [`.github/PULL_REQUEST_TEMPLATE.md`](.github/PULL_REQUEST_TEMPLATE.md) | Default pull request checklist                                                      |
 
 ## How the defaults work
 

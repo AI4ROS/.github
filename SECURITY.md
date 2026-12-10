@@ -4,14 +4,14 @@
 
 AI4ROS projects are developed on their default branch (`main`) and published as tagged releases. Security fixes are applied to the latest release line of each project. Older releases may not receive fixes, so please reproduce the issue with the latest release before reporting it.
 
-| Project | Supported |
-| :--- | :--- |
-| [yolo_ros](https://github.com/AI4ROS/yolo_ros) | Latest release and `main` |
-| [llama_ros](https://github.com/AI4ROS/llama_ros) | Latest release and `main` |
-| [whisper_ros](https://github.com/AI4ROS/whisper_ros) | Latest release and `main` |
+| Project                                                | Supported                 |
+| :----------------------------------------------------- | :------------------------ |
+| [yolo_ros](https://github.com/AI4ROS/yolo_ros)         | Latest release and `main` |
+| [llama_ros](https://github.com/AI4ROS/llama_ros)       | Latest release and `main` |
+| [whisper_ros](https://github.com/AI4ROS/whisper_ros)   | Latest release and `main` |
 | [audio_common](https://github.com/AI4ROS/audio_common) | Latest release and `main` |
-| [piper_ros](https://github.com/AI4ROS/piper_ros) | Latest release and `main` |
-| [chatbot_ros](https://github.com/AI4ROS/chatbot_ros) | Latest release and `main` |
+| [piper_ros](https://github.com/AI4ROS/piper_ros)       | Latest release and `main` |
+| [chatbot_ros](https://github.com/AI4ROS/chatbot_ros)   | Latest release and `main` |
 
 A repository may publish its own `SECURITY.md`; when it does, that policy takes precedence for that repository.
 
