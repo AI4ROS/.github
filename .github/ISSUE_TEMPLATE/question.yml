@@ -1,0 +1,65 @@
+name: Question or usage help
+description: Ask for help using an AI4ROS package
+title: "[Question]: "
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Before opening a question, please read the repository README, the `docs/` folder and the example launch files. If you are still stuck, include enough detail for someone to reproduce your setup.
+
+        For security issues, follow the [security policy](https://github.com/AI4ROS/.github/blob/main/SECURITY.md) instead.
+
+  - type: input
+    id: project
+    attributes:
+      label: Repository and package
+      description: Which AI4ROS repository and package are you using?
+      placeholder: e.g. whisper_ros / whisper_ros
+    validations:
+      required: true
+
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+      description: What are you trying to do, and where are you stuck?
+    validations:
+      required: true
+
+  - type: textarea
+    id: tried
+    attributes:
+      label: What have you tried?
+      description: Commands, configuration changes, documentation you followed, and the result.
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: ROS 2 distribution, installation method, OS and architecture, GPU and driver versions, model and version.
+      placeholder: |
+        - ROS 2: Jazzy (source build)
+        - OS: Ubuntu 24.04 (x86_64)
+        - GPU: NVIDIA RTX 3060, driver 580, CUDA 12.6
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant logs
+      description: Paste any warnings or errors. Use a paste service if they are long.
+      render: shell
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Checklist
+      options:
+        - label: I searched the existing issues and discussions.
+          required: true
+        - label: I read the README and the relevant documentation.
+          required: true
+        - label: I removed secrets, API keys and private data from logs and attachments.
+          required: true

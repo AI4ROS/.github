@@ -1,0 +1,124 @@
+name: Bug report
+description: Report a reproducible problem in an AI4ROS package
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a bug. Please fill in as much as you can — complete reports are much easier to reproduce and fix.
+
+        If this is a security vulnerability, do **not** open a public issue; follow the [security policy](https://github.com/AI4ROS/.github/blob/main/SECURITY.md) instead.
+
+  - type: input
+    id: project
+    attributes:
+      label: Repository and package
+      description: Which AI4ROS repository and package are affected?
+      placeholder: e.g. yolo_ros / yolo_ros
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: Version or commit
+      description: Release tag or commit SHA.
+      placeholder: e.g. 5.0.0 or 1a2b3c4
+    validations:
+      required: true
+
+  - type: dropdown
+    id: ros_distro
+    attributes:
+      label: ROS 2 distribution
+      options:
+        - Foxy
+        - Galactic
+        - Humble
+        - Iron
+        - Jazzy
+        - Kilted
+        - Lyrical
+        - Rolling
+        - Other / not sure
+    validations:
+      required: true
+
+  - type: dropdown
+    id: install_method
+    attributes:
+      label: Installation method
+      options:
+        - Source build with colcon
+        - Docker image
+        - Binary packages (apt)
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, architecture, GPU, driver, CUDA/cuDNN/TensorRT, ONNX Runtime or llama.cpp/whisper.cpp version, and anything else relevant.
+      placeholder: |
+        - OS: Ubuntu 24.04 (x86_64)
+        - GPU: NVIDIA RTX 4090, driver 580, CUDA 13
+        - Model: yolo26s.onnx (Ultralytics export)
+    validations:
+      required: true
+
+  - type: textarea
+    id: what_happened
+    attributes:
+      label: What happened?
+      description: A clear and concise description of the problem.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: The smallest sequence that triggers the problem.
+      placeholder: |
+        1. Build the workspace with ...
+        2. Launch ...
+        3. Send ...
+        4. Observe ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: What did you expect to happen?
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant logs or traceback
+      description: Paste the full error output. Use a paste service if it is very long.
+      render: shell
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: Additional context
+      description: Screenshots, configuration files, model export commands, related issues, or anything else that helps.
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Checklist
+      options:
+        - label: I searched the existing issues and this is not a duplicate.
+          required: true
+        - label: I can reproduce this with the latest release or the default branch.
+          required: false
+        - label: I removed secrets, API keys and private data from logs and attachments.
+          required: true

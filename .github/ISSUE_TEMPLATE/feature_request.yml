@@ -1,0 +1,64 @@
+name: Feature request
+description: Propose a new capability or improvement for an AI4ROS project
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve AI4ROS. Describe the problem and the outcome you need, not only the implementation you have in mind.
+
+  - type: input
+    id: project
+    attributes:
+      label: Repository and package
+      description: Which AI4ROS repository and package should change?
+      placeholder: e.g. llama_ros / llama_ros
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or use case
+      description: What are you trying to do, and what is missing or difficult today?
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution
+      description: Describe the behavior, API or integration you would like.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives and workarounds
+      description: What have you tried? Are there existing ROS 2 packages or upstream features that cover this?
+
+  - type: textarea
+    id: impact
+    attributes:
+      label: Who benefits?
+      description: Describe the users, robots or workflows that would benefit, and any compatibility or performance considerations.
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: Additional context
+      description: Links, references, mockups or example configurations.
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Checklist
+      options:
+        - label: I searched the existing issues and this is not a duplicate.
+          required: true
+        - label: I read the contributing guide.
+          required: false
+        - label: I am willing to contribute an implementation or help test it.
+          required: false
