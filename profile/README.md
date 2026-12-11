@@ -29,12 +29,13 @@ The result is a practical AI toolkit for robotics: a robot can **see**, **hear**
 | [**audio_common**](https://github.com/AI4ROS/audio_common) | PortAudio-based audio capture and playback for ROS 2, with espeak TTS, a WAV music player and WebRTC acoustic echo cancellation so a robot can keep listening while it speaks.                                                             |                              [README](https://github.com/AI4ROS/audio_common#readme)                              |    MIT     |
 | [**piper_ros**](https://github.com/AI4ROS/piper_ros)       | Piper neural text-to-speech for ROS 2, with Hugging Face voice downloads, multi-speaker voices and English/Spanish launch examples.                                                                                                        |                               [README](https://github.com/AI4ROS/piper_ros#readme)                                |    MIT     |
 | [**chatbot_ros**](https://github.com/AI4ROS/chatbot_ros)   | A complete voice assistant for ROS 2, orchestrating Whisper, llama_ros, Piper and AEC with a YASMIN state machine. Barge-in, short- and long-term memory, voice-friendly answers.                                                          |                              [README](https://github.com/AI4ROS/chatbot_ros#readme)                               | Apache-2.0 |
+| [**huggingface-hub-cpp**](https://github.com/AI4ROS/huggingface-hub-cpp) | Unofficial C++ client for the Hugging Face Hub: a native `hf_hub_download` for models and assets, with no Python runtime dependency.                                                                                                       | [README](https://github.com/AI4ROS/huggingface-hub-cpp#readme) · [docs](https://ai4ros.github.io/huggingface-hub-cpp/) | MIT        |
 
 > **Model licenses are separate.** The repositories are open source, but model weights keep their upstream licenses. For example, Ultralytics YOLO weights are AGPL-3.0 unless you have a commercial license from Ultralytics. Always check the license of the model you deploy.
 
 ## Quick start
 
-All projects are standard ROS 2 `colcon` packages. You need a working ROS 2 installation, `rosdep` and (where noted) `vcstool`.
+All robotics projects are standard ROS 2 `colcon` packages. You need a working ROS 2 installation, `rosdep` and (where noted) `vcstool`.
 
 ### See: object detection with YOLO
 
@@ -97,7 +98,7 @@ If you use AI4ROS in academic work, cite the repository you use — citation met
 
 ## Built on
 
-AI4ROS stands on the work of [llama.cpp](https://github.com/ggerganov/llama.cpp), [whisper.cpp](https://github.com/ggerganov/whisper.cpp), [Ultralytics](https://github.com/ultralytics/ultralytics), [Piper](https://github.com/OHF-Voice/piper1-gpl), [Silero VAD](https://github.com/snakers4/silero-vad), [PortAudio](https://www.portaudio.com/), [ONNX Runtime](https://onnxruntime.ai/) and the [ROS 2](https://ros.org/) ecosystem.
+AI4ROS stands on the work of the [Hugging Face Hub](https://github.com/huggingface/huggingface_hub), [llama.cpp](https://github.com/ggerganov/llama.cpp), [whisper.cpp](https://github.com/ggerganov/whisper.cpp), [Ultralytics](https://github.com/ultralytics/ultralytics), [Piper](https://github.com/OHF-Voice/piper1-gpl), [Silero VAD](https://github.com/snakers4/silero-vad), [PortAudio](https://www.portaudio.com/), [ONNX Runtime](https://onnxruntime.ai/) and the [ROS 2](https://ros.org/) ecosystem.
 
 ---
 
